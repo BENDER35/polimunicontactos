@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/bin/Debug/net10.0/PolimuniContactos
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/bin/Debug/net10.0/PolimuniContactos.deps.json
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/bin/Debug/net10.0/PolimuniContactos.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/bin/Debug/net10.0/PolimuniContactos.dll
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/bin/Debug/net10.0/PolimuniContactos.pdb
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/PolimuniContactos.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/PolimuniContactos.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/PolimuniContactos.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/PolimuniContactos.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/PolimuniContactos.dll
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/refint/PolimuniContactos.dll
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/PolimuniContactos.pdb
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/PolimuniContactos.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/ref/PolimuniContactos.dll
