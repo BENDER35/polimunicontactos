@@ -34,3 +34,20 @@ Personas de referencia de ejemplo:
 
 ## Licenciamiento
 Software educativo para consulta de datos públicos.
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`net/PolimuniContactos/PolimuniContactos.csproj`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/polimunicontactos.cmd` / `windows/polimunicontactos.ps1`, o el proyecto .NET: `net/PolimuniContactos/PolimuniContactos.csproj` | `powershell -ExecutionPolicy Bypass -File windows\polimunicontactos.ps1 --list` · `windows\polimunicontactos.cmd` |
+| Android (APK) | `android/polimunicontactos.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/polimunicontactos.sh` | `bash termux/polimunicontactos.sh --install` · `bash termux/polimunicontactos.sh --list` · `bash termux/polimunicontactos.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/polimunicontactos · GitLab: https://gitlab.com/BENDER_5000/polimunicontactos
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
