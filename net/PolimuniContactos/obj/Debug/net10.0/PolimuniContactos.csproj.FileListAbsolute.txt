@@ -12,3 +12,4 @@
 /home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/PolimuniContactos.pdb
 /home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/PolimuniContactos.genruntimeconfig.cache
 /home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/ref/PolimuniContactos.dll
+/home/bender/Descargas/paginas_amarillas_polimuni/net/PolimuniContactos/obj/Debug/net10.0/PolimuniContactos.sourcelink.json

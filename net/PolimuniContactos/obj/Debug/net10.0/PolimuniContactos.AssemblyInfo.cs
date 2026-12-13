@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PolimuniContactos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bda491b1bf10740ac4eecd8849d5950d77ac128b")]
 [assembly: System.Reflection.AssemblyProductAttribute("PolimuniContactos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PolimuniContactos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
